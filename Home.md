@@ -1,16 +1,16 @@
 Welcome to the pyramid-jwt wiki!
 Prepare your environment of Pyramid, we work with python 3.5
 
-* 1. > > > > > anouar99pac: sudo apt-get install python-virtualenv
-* 1. > > > > > anouar99pac: mkdir -p Projects/pyramid-demo
-* 1. > > > > > anouar99pac: virtualenv -p /usr/bin/python3 Projects/pyramid-demo
-* 1. > > > > > 	Already using interpreter /usr/bin/python3
-* 1. > > > > > 	Using base prefix '/usr'
-* 1. > > > > > 	New python executable in Projects/pyramid-demo/bin/python3
-* 1. > > > > > 	Also creating executable in Projects/pyramid-demo/bin/python
-* 1. > > > > > 	Installing setuptools, pip...done.
-* 1. > > > > > anouar99pac: cd Projects/pyramid-demo
-* 1. > > > > > anouar99pac: . bin/activate
+* 1. > anouar99pac: sudo apt-get install python-virtualenv
+* 1. > anouar99pac: mkdir -p Projects/pyramid-demo
+* 1. > anouar99pac: virtualenv -p /usr/bin/python3 Projects/pyramid-demo
+* 1. > Already using interpreter /usr/bin/python3
+* 1. > Using base prefix '/usr'
+* 1. > New python executable in Projects/pyramid-demo/bin/python3
+* 1. > Also creating executable in Projects/pyramid-demo/bin/python
+* 1. > Installing setuptools, pip...done.
+* 1. > anouar99pac: cd Projects/pyramid-demo
+* 1. > anouar99pac: . bin/activate
 
 pip install pyramid 
 
